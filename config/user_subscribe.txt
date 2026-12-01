@@ -3,7 +3,7 @@
 # This is a list of subscription sources, with one subscription address per line
 # Supports setting UA: https://xxx.com/subscribe.m3u UA="xxx"
 
-
+https://hrtv.118138.xyz/tv_proxy.m3u
 https://raw.githubusercontent.com/zilong7728/Collect-IPTV/refs/heads/main/best_sorted.m3u
 #可用频道：371个，4K全，央卫1080为主，用时23分钟；
 https://raw.githubusercontent.com/jn950/live/refs/heads/main/tv/pllive.txt
